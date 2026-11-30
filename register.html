@@ -13,24 +13,22 @@
 </head>
 <body>
 
-  <!-- Navbar -->
-  <header class="navbar">
-    <div class="container">
-      <a href="index.html" class="logo">Matcha <em>holic</em></a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">Matcha <em>holic</em></a>
 
-      <nav class="nav-links" aria-label="Navigasi utama">
-        <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
-        <a href="menu/menu.html" class="nav-link">Menu</a>
-        <a href="#kontak-pop" class="nav-link">Kontak</a>
+      <nav class="nav" aria-label="Navigasi utama">
+        <a class="nav__link nav__link--active" href="index.html" aria-current="page">Home</a>
+        <a class="nav__link" href="menu/menu.html">Menu</a>
+        <a class="nav__link" href="kontak.html">Kontak</a>
       </nav>
 
-      <div class="nav-actions">
-        <a href="login.html" class="button-primary">Masuk / Daftar</a>
+      <div class="site-header__actions">
+        <a class="btn btn--primary btn--sm" href="login.html">Masuk / Daftar</a>
       </div>
     </div>
   </header>
 
-  <!-- Konten -->
   <main class="main">
     <section class="register-card" aria-labelledby="judul-daftar">
       <h1 class="register-title" id="judul-daftar">Daftar Akun Baru</h1>
@@ -92,7 +90,6 @@
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
@@ -114,7 +111,7 @@
           <ul class="footer-links">
             <li><a href="#" class="footer-link">Tentang kami</a></li>
             <li><a href="#" class="footer-link">Kebijakan privasi</a></li>
-            <li><a href="#kontak-pop" class="footer-link">Kontak</a></li>
+            <li><a href="kontak.html" class="footer-link">Kontak</a></li>
           </ul>
         </nav>
 
@@ -144,9 +141,6 @@
     </div>
   </footer>
 
-  <!-- ===== Pop-up demo pendaftaran (HTML + CSS saja, tanpa JavaScript) =====
-       Isian form hanya untuk tampilan demo: tidak dikirim, tidak disimpan,
-       dan tidak dimasukkan ke URL. -->
   <div class="mh-overlay" id="pendaftaran-berhasil" role="dialog" aria-modal="true" aria-labelledby="pendaftaran-berhasil-judul">
     <div class="mh-pop">
       <a class="mh-pop__close" href="register.html" aria-label="Tutup">&times;</a>
@@ -159,53 +153,6 @@
     </div>
   </div>
 
-  <!-- ===== Pop-up Kontak (HTML + CSS saja, tanpa JavaScript) =====
-       Seluruh kanal kontak di bawah ini BELUM tersedia di berkas proyek
-       (tidak ada nomor telepon, alamat, email, maupun akun media sosial
-       yang tercatat), sehingga ditampilkan sebagai placeholder yang jelas
-       agar dapat dilengkapi nanti. Tidak ada data yang dikarang. -->
-  <div class="mh-overlay" id="kontak-pop" role="dialog" aria-modal="true" aria-labelledby="kontak-pop-judul">
-    <div class="mh-pop">
-      <a class="mh-pop__close" href="#" aria-label="Tutup">&times;</a>
-      <p class="mh-pop__badge" id="kontak-pop-judul-label">Informasi kontak</p>
-      <h2 class="mh-pop__title" id="kontak-pop-judul">Kontak Matcha holic</h2>
-      <p class="mh-pop__sub">Kanal kontak resmi Matcha holic. Bagian yang belum tersedia di proyek ditandai placeholder.</p>
-
-     <dl class="mh-kontak">
-        <div class="mh-kontak__row">
-          <dt class="mh-kontak__label">Alamat kedai</dt>
-          <dd class="mh-kontak__value"><span class="mh-kontak__todo">Jl. kemiri 3 gang randu</span></dd>
-        </div>
-        <div class="mh-kontak__row">
-          <dt class="mh-kontak__label">WhatsApp / Telepon</dt>
-          <dd class="mh-kontak__value"><span class="mh-kontak__todo">08521234567</span></dd>
-        </div>
-        <div class="mh-kontak__row">
-          <dt class="mh-kontak__label">Email</dt>
-          <dd class="mh-kontak__value"><span class="mh-kontak__todo">matchaholic@gmail.com</span></dd>
-        </div>
-        <div class="mh-kontak__row">
-          <dt class="mh-kontak__label">Jam operasional</dt>
-          <dd class="mh-kontak__value"><span class="mh-kontak__todo">24 Jam</span></dd>
-        </div>
-        <div class="mh-kontak__row">
-          <dt class="mh-kontak__label">Media sosial</dt>
-          <dd class="mh-kontak__value"><span class="mh-kontak__todo">@matcha_holic</span></dd>
-        </div>
-      </dl>
-
-      <p class="mh-pop__note">Tidak ada nomor, alamat, atau akun media sosial yang dikarang. Isi placeholder di atas sesuai data resmi Matcha holic sebelum dipublikasikan.</p>
-
-      <div class="mh-pop__actions">
-        <a class="mh-btn mh-btn--dark" href="#">Tutup</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===== Pop-up demo: daftar dengan Google (HTML + CSS saja) =====
-       Simulasi tampilan saja: tidak ada koneksi ke Google, tidak ada akun
-       yang dibuat atau diverifikasi, dan tidak ada data pendaftaran yang
-       dikirim maupun disimpan. -->
   <div class="mh-overlay" id="demo-google" role="dialog" aria-modal="true" aria-labelledby="demo-google-judul">
     <div class="mh-pop">
       <a class="mh-pop__close" href="#" aria-label="Tutup">&times;</a>
@@ -219,10 +166,6 @@
     </div>
   </div>
 
-  <!-- ===== Pop-up demo: daftar dengan Facebook (HTML + CSS saja) =====
-       Simulasi tampilan saja: tidak ada koneksi ke Facebook, tidak ada akun
-       yang dibuat atau diverifikasi, dan tidak ada data pendaftaran yang
-       dikirim maupun disimpan. -->
   <div class="mh-overlay" id="demo-facebook" role="dialog" aria-modal="true" aria-labelledby="demo-facebook-judul">
     <div class="mh-pop">
       <a class="mh-pop__close" href="#" aria-label="Tutup">&times;</a>
