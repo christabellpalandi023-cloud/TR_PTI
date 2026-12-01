@@ -254,6 +254,24 @@ body:has(.mh-overlay:target) {
   outline-offset: 2px;
 }
 
+/* ---------- Validasi form pemesanan (HTML + CSS saja) ------------------- */
+/* Tombol "Pesan" versi peringatan disembunyikan secara bawaan. */
+#pesan-form .mh-submit-warn {
+  display: none;
+}
+
+/* Jika Nama atau Nomor WhatsApp masih kosong, sembunyikan tombol yang menuju
+   pembayaran dan tampilkan tombol yang memunculkan pop-up peringatan. */
+#pesan-form:has(#pesan-nama:placeholder-shown) .mh-submit-ok,
+#pesan-form:has(#pesan-wa:placeholder-shown) .mh-submit-ok {
+  display: none;
+}
+
+#pesan-form:has(#pesan-nama:placeholder-shown) .mh-submit-warn,
+#pesan-form:has(#pesan-wa:placeholder-shown) .mh-submit-warn {
+  display: inline-flex;
+}
+
 /* ==========================================================================
    Metode pembayaran
    ========================================================================== */
