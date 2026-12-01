@@ -162,8 +162,20 @@
       </div>
 
       <div class="mh-pop__actions">
-        <a class="mh-btn mh-btn--dark" href="#pesan-bayar">Pesan</a>
+        <a class="mh-btn mh-btn--dark mh-submit-ok" href="#pesan-bayar">Pesan</a>
+        <a class="mh-btn mh-btn--dark mh-submit-warn" href="#pesan-error">Pesan</a>
         <a class="mh-btn mh-btn--light" href="#detail-produk">Batal</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="mh-overlay" id="pesan-error" role="alertdialog" aria-modal="true" aria-labelledby="pesan-error-judul">
+    <div class="mh-pop">
+      <a class="mh-pop__close" href="#pesan-form" aria-label="Tutup peringatan">&times;</a>
+      <h2 class="mh-pop__title" id="pesan-error-judul">Form belum lengkap</h2>
+      <p class="mh-pop__sub">Form harus diisi dan tidak boleh kosong. Mohon lengkapi <strong>Nama</strong> dan <strong>Nomor WhatsApp</strong> terlebih dahulu.</p>
+      <div class="mh-pop__actions">
+        <a class="mh-btn mh-btn--dark" href="#pesan-form">Kembali ke form</a>
       </div>
     </div>
   </div>
